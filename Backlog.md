@@ -22,7 +22,7 @@
 - Vamos a hacer que los Admin triggereen el expirado
 - O hacemos que a 1 dia o 2 se venzan automaticamente?
 
-
+9. Analizar implementación para obtener IP de origen
 
 # Done
 
