@@ -1,4 +1,4 @@
-# Pending
+# Pending Task
 
 1. Flujo final de envio de mails
    a- Buscar service de AWS para envio de mails
@@ -12,3 +12,7 @@
 4. Crear algun mecanismo para generar un backup diario?
 
 
+# Done
+
+* Seat + SeatRecommendation + Contact + Booking (Controller, Services, Repositories, Entities, Dtos)
+* First connection with AWS
