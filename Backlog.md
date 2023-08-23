@@ -1,16 +1,18 @@
 # Pending Task
 
-1. Flujo final de envio de mails  
+1. Pruebas de edicion de asientos en paralelo
+ 
+2. Flujo final de envio de mails  
 - [ ] Buscar service de AWS para envio de mails  
 - [ ] Implementacion de Templates para los 3 mails
    - Dejar aclarado que no se olvide ese codigo de reserva porque es necesario.
 - [ ] Implementacion de codigo  
 
-2. Implementacion de funciones de Admin
+3. Implementacion de funciones de Admin
 
-3. Monitoring & Alerts 
+4. Monitoring & Alerts 
 
-4. Crear algun mecanismo para generar un backup diario?
+5. Crear algun mecanismo para generar un backup diario?
 
 
 
