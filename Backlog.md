@@ -1,9 +1,9 @@
 # Pending Task
 
 1. Flujo final de envio de mails
-   a- Buscar service de AWS para envio de mails
-   b- Implementacion de Templates para los 3 mails
-   c- Implementacion de codigo
+* Buscar service de AWS para envio de mails
+* Implementacion de Templates para los 3 mails
+* Implementacion de codigo
 
 2. Implementacion de funciones de Admin
 
