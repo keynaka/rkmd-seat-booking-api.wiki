@@ -14,6 +14,14 @@
 
 5. Crear algun mecanismo para generar un backup diario?
 
+6. Crear Flujo de Reporteria
+
+7. Crear Job que expire los Bookings pasados
+
+8. Consultar tema de expirado de Asientos 
+- Vamos a hacer que los Admin triggereen el expirado
+- O hacemos que a 1 dia o 2 se venzan automaticamente?
+
 
 
 # Done
