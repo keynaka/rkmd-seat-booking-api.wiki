@@ -1,5 +1,7 @@
 # Pending Task
 
+***
+
 1. Flujo final de envio de mails
    a- Buscar service de AWS para envio de mails
    b- Implementacion de Templates para los 3 mails
@@ -11,6 +13,7 @@
 
 4. Crear algun mecanismo para generar un backup diario?
 
+***
 
 # Done
 
