@@ -6,6 +6,10 @@
 - [ ] Buscar service de AWS para envio de mails  
 - [ ] Implementacion de Templates para los 3 mails
    - Dejar aclarado que no se olvide ese codigo de reserva porque es necesario.
+   - Tipos de mails: 
+      - Mail para cuándo reservó las butacas desde la web.
+      - Mail para cuándo pagó las entradas (quizás podría ser sólo para pago por Mercado Pago).
+      - Mail para cuándo se cayó una reserva.
 - [ ] Implementacion de codigo  
 
 3. Implementacion de funciones de Admin
