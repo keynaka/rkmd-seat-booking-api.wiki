@@ -2,7 +2,6 @@
 
 - Asociar sub-dominio de matsudaiko.com.ar
 - Quitar código en desuso
-- Testing de todo que debemos tener un coverage del 10..20% jajajajaja
 - Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED)  
 
@@ -12,17 +11,25 @@ Alertas/Trobleshooting:
 - Analizar alertas de AWS
 - Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
 - Verificar funcionamiento del back-up diario
+- Monitoreo (?)
+
+Testing:
+- Testing de todo que debemos tener un coverage del 10..20% jajajajaja
+- Pruebas de edicion de asientos en paralelo
 
 Para el usuario final: 
-- Enviar mail cuando finaliza el proceso de reserva 
-- Enviar mail cuando realiza el pago de las entradas 
-- Enviar mail cuando se cumple la fecha de vencimiento del pago
+- Mail para cuándo el cliente reservó las butacas desde la web.
+- Mail para cuándo el cliente pagó las entradas
+- Mail para cuándo se le venció la fecha de pago al cliente.
 
 Para los admins:
 - Agregar seguridad en los endpoint que usan los admins
 - Crear cuentas de admins
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Botón (GET) que modifique el estado del pago/reserva)
 - Hacer endpoint para Bóton (GET) -> punto anterior
+
+Nice to have:
+- Analizar implementación para obtener IP de origen para evitar spam
 
 Previo a PROD: 
 - Finalizado el desarrollo y pruebas, limpiar la base de datos
