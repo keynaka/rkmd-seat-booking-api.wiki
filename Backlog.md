@@ -4,7 +4,7 @@
 
 ----
 
-No se: 
+Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - Quitar código en desuso 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
@@ -13,7 +13,7 @@ No se:
 Para Rodri: 
 - Mapa de las butacas vacantes y ocupadas (Ver si es posible, colocar: row y column) -> tool tip (?) 
 
-Alertas/Trobleshooting:
+Alertas&Trobleshooting:
 - Definir que alertar
 - :triangular_flag_on_post: Enviar mail cuando se produce una excepción StackTrace (Analizar)
 - Analizar alertas de AWS
