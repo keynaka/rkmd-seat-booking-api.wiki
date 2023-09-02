@@ -1,37 +1,39 @@
 ## AI (Action Items)
 
-No se:
-- Asociar sub-dominio de matsudaiko.com.ar 1️⃣ 
-- Quitar código en desuso
-- Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
-- Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
+:triangular_flag_on_post: Prioridad alta
+
+----
+
+No se: 
+- :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
+- Quitar código en desuso 
+- :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
+- :triangular_flag_on_post: Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 
 Para Rodri: 
 - Mapa de las butacas vacantes y ocupadas (Ver si es posible, colocar: row y column) -> tool tip (?) 
 
 Alertas/Trobleshooting:
 - Definir que alertar
-- Enviar mail cuando se produce una excepción (Analizar)
+- :triangular_flag_on_post: Enviar mail cuando se produce una excepción (Analizar)
 - Analizar alertas de AWS
-- Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
-- Verificar funcionamiento del back-up diario
-- Monitoreo (?)
+- :triangular_flag_on_post: Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
+- :triangular_flag_on_post: Verificar funcionamiento del back-up diario
 
 Testing:
 - Testing de todo que debemos tener un coverage del 10..20% jajajajaja
 - Pruebas de edicion de asientos en paralelo
 
 Para el usuario final: 
-- Mail para cuándo el cliente reservó las butacas desde la web.
-- Mail para cuándo el cliente pagó las entradas
-- Mail para cuándo se le venció la fecha de pago al cliente.
+- :triangular_flag_on_post: Mail para cuándo el cliente reservó las butacas desde la web.
+- :triangular_flag_on_post: Mail para cuándo el cliente pagó las entradas
+- :triangular_flag_on_post: Mail para cuándo se le venció la fecha de pago al cliente.
 
 Para los admins:
 - Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
-- Agregar seguridad en los endpoint que usan los admins
+- :triangular_flag_on_post: Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 - Crear cuentas de admins
-- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Botón (GET) que modifique el estado del pago/reserva)
-- Hacer endpoint para Bóton (GET) -> punto anterior
+- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
 
 Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
