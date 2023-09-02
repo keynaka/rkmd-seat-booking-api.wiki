@@ -3,7 +3,10 @@
 - Asociar sub-dominio de matsudaiko.com.ar
 - Quitar código en desuso
 - Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
-- Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED)  
+- Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
+
+Para Rodri: 
+- Mapa de las butacas vacantes y ocupadas (Ver si es posible, colocar: row y column) -> tool tip (?) 
 
 Alertas/Trobleshooting:
 - Definir que alertar
@@ -23,6 +26,7 @@ Para el usuario final:
 - Mail para cuándo se le venció la fecha de pago al cliente.
 
 Para los admins:
+- Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 - Agregar seguridad en los endpoint que usan los admins
 - Crear cuentas de admins
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Botón (GET) que modifique el estado del pago/reserva)
