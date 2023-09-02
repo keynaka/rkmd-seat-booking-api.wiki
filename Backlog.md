@@ -1,5 +1,6 @@
 ## AI (Action Items)
 
+No se:
 - Asociar sub-dominio de matsudaiko.com.ar
 - Quitar código en desuso
 - Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
