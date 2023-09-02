@@ -34,6 +34,7 @@ Para los admins:
 - :triangular_flag_on_post: Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 - Crear cuentas de admins
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
+- GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 
 Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
