@@ -46,10 +46,6 @@ Previo a PROD:
 
 ## WIP
 - :warning: IMPORTANTE: solicitar y verificar renovación de dominio de matsuridaiko.com.ar - Fecha de vencimiento: 
-- :construction: :rice_ball: **WIP-KEY** Seteo de expiration_date respecto del metodo de pago. 
-Para el caso Cash: Logica de que Sabado ofrecer dependiendo de la fecha. Si es Sab-Dom-Lun-Mar ofrecer este sabado, si es Mier-Jue-Vie ofrecer este Sabado o el Otro. 
-Para el caso MP: Ofrecer solo 24hrs??
-- :construction: :rice_ball: **WIP-KEY** Creacion del Job diario a las 00:00hrs, que se encargue de liberar asientos que superen (expiration_date + 48hrs) para el caso de MP y (expiration_date + 24hrs ??) para Cash
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
 
 ----
@@ -63,6 +59,10 @@ Para el caso MP: Ofrecer solo 24hrs??
 - :white_check_mark: Crear endpoint PUT /seat/prereserve -  Body: List<Seats>. Este endpoint debe de actualizar los lastUpdated de los seats y devolver 400 en caso de que el lastUpdated ya este dentro de los 5 minutos. Hay q agregar el lastUpdated a los seats. Agregar logica de que los asientos vacantes son los que tengan el estado VACANT y el lastUpdated sea mayor a 5 minutos desde ahora
 - :white_check_mark: Agregar al endpoint de POST /v2/bookings de que si pasaron los 5 minutos de los asientos, entonces no se cree la reserva y devuelva un 408 (Request Timeout podria ser)  
 - :white_check_mark: Setear formato de mails junto con los Admin de Confirmacion de reserva y Confirmacion de Pago. Tambien definir que procedimiento adoptar: Expirado automatico o manual 
+- :white_check_mark: Seteo de expiration_date respecto del metodo de pago. 
+Para el caso Cash: Logica de que Sabado ofrecer dependiendo de la fecha. Si es Sab-Dom-Lun-Mar ofrecer este sabado, si es Mier-Jue-Vie ofrecer este Sabado o el Otro. 
+Para el caso MP: Ofrecer solo 24hrs??
+- :white_check_mark: Creacion del Job diario a las 00:00hrs, que se encargue de liberar asientos que superen (expiration_date + 48hrs) para el caso de MP y (expiration_date + 24hrs ??) para Cash
 
 Para el usuario final: 
 - :white_check_mark: Mail para cuándo el cliente reservó las butacas desde la web.
