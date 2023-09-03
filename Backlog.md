@@ -33,6 +33,8 @@ Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
 - Analizar si se debe colocar limite de reservas por DNI
 
+----
+
 Previo a PROD: 
 - Finalizado el desarrollo y pruebas, limpiar la base de datos
 - Crear las butacas
