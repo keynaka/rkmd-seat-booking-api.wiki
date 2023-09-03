@@ -39,6 +39,8 @@ Previo a PROD:
 - Finalizado el desarrollo y pruebas, limpiar la base de datos
 - Crear las butacas
 - Setear los precios de las butacas
+- Definir cantidad de días de reserva provisoria para pago en cash.
+- Definir cantidad de días de reserva provisoria para pago por Mercado Pago.
 
 ----
 
