@@ -7,7 +7,6 @@
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - Quitar código en desuso 
-- :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - :triangular_flag_on_post: Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 
 Para Rodri: 
@@ -46,6 +45,7 @@ Previo a PROD:
 ## WIP
 - :warning: IMPORTANTE: solicitar y verificar renovación de dominio de matsuridaiko.com.ar - Fecha de vencimiento: 
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
+- :construction: :rice_ball: **WIP-KEY** Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - :construction: :rice_ball: **WIP-KEY** Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 - :construction: :rice_ball: **WIP-KEY** GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 - :construction: :rice_ball: **WIP-KEY** Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
