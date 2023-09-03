@@ -28,7 +28,6 @@ Para los admins:
 - Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 - Crear cuentas de admins
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
-- GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 
 Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
@@ -47,6 +46,7 @@ Previo a PROD:
 - :warning: IMPORTANTE: solicitar y verificar renovación de dominio de matsuridaiko.com.ar - Fecha de vencimiento: 
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
 - :construction: :rice_ball: **WIP-KEY** Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
+- :construction: :rice_ball: **WIP-KEY** GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 
 ----
 
