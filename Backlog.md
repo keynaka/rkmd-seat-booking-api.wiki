@@ -48,7 +48,7 @@ Previo a PROD:
 ## WIP
 
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
-- :construction: :rice_ball: **WIP-KEY** Implementar logica de fechas de pago y entrega de tickets
+- :construction: :rice_ball: **WIP-KEY** Implementar logica de fechas de pago y entrega de tickets; FECHA - HOR_INI - HOR_FIN - LUGAR - ENCARGADO
 
 
 ----
