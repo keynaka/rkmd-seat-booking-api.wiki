@@ -27,7 +27,7 @@ Testing:
 Para los admins:
 - Crear cuentas de admins
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
-- Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
+- :triangular_flag_on_post: Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 - Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 
 Nice to have:
