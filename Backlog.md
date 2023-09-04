@@ -47,7 +47,6 @@ Previo a PROD:
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
 - :construction: :rice_ball: **WIP-KEY** Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - :construction: :rice_ball: **WIP-KEY** Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
-- :construction: :rice_ball: **WIP-KEY** GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 - :construction: :rice_ball: **WIP-KEY** Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 
 ----
@@ -65,6 +64,7 @@ Previo a PROD:
 Para el caso Cash: Logica de que Sabado ofrecer dependiendo de la fecha. Si es Sab-Dom-Lun-Mar ofrecer este sabado, si es Mier-Jue-Vie ofrecer este Sabado o el Otro. 
 Para el caso MP: Ofrecer solo 24hrs??
 - :white_check_mark: Creacion del Job diario a las 00:00hrs, que se encargue de liberar asientos que superen (expiration_date + 48hrs) para el caso de MP y (expiration_date + 24hrs ??) para Cash
+- :white_check_mark: GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 
 Para el usuario final: 
 - :white_check_mark: Mail para cuándo el cliente reservó las butacas desde la web.
