@@ -7,7 +7,8 @@
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - Quitar código en desuso 
-- :triangular_flag_on_post: Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
+- Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
+- :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 
 Para Rodri: 
 - Mapa de las butacas vacantes y ocupadas (Ver si es posible, colocar: row y column) -> tool tip (?) 
@@ -26,6 +27,8 @@ Testing:
 Para los admins:
 - Crear cuentas de admins
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
+- Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
+- Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 
 Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
@@ -45,9 +48,8 @@ Previo a PROD:
 ## WIP
 
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
-- :construction: :rice_ball: **WIP-KEY** Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
-- :construction: :rice_ball: **WIP-KEY** Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
-- :construction: :rice_ball: **WIP-KEY** Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
+- :construction: :rice_ball: **WIP-KEY** Implementar logica de fechas de pago y entrega de tickets
+
 
 ----
 
