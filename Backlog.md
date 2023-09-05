@@ -68,7 +68,7 @@ Previo a PROD:
 Para el caso Cash: Logica de que Sabado ofrecer dependiendo de la fecha. Si es Sab-Dom-Lun-Mar ofrecer este sabado, si es Mier-Jue-Vie ofrecer este Sabado o el Otro. 
 Para el caso MP: Ofrecer solo 24hrs??
 - :white_check_mark: Creacion del Job diario a las 00:00hrs, que se encargue de liberar asientos que superen (expiration_date + 48hrs) para el caso de MP y (expiration_date + 24hrs ??) para Cash
--  GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
+- :white_check_mark: GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 - :white_check_mark: solicitar y verificar renovación de dominio de matsuridaiko.com.ar - Fecha de vencimiento: 
 - :white_check_mark: Fix endpoint GET -> /v2/bookings/{bookingCode}/contacts/{dni}, retorna HttpStatus500 al consultar una reserva. Quitar verificación de hashCode de BCrypt
 
