@@ -9,6 +9,7 @@ Others:
 - Quitar código en desuso 
 - Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
+- :triangular_flag_on_post: Agregar logica de conversion de TimeZone
 
 Para Rodri: 
 - Mapa de las butacas vacantes y ocupadas (Ver si es posible, colocar: row y column) -> tool tip (?) 
