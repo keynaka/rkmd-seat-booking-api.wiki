@@ -42,6 +42,7 @@ Previo a PROD:
 - Setear los precios de las butacas
 - Setear cantidad de días de reserva provisoria para pago en cash.
 - Setear cantidad de días de reserva provisoria para pago por Mercado Pago.
+- Sacar la opcion de Mercado Pago en la primer salida a Members&Family
 
 ----
 
