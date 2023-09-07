@@ -6,8 +6,6 @@
 
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
-- Quitar código en desuso 
-- Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - :triangular_flag_on_post: Agregar logica de conversion de TimeZone
 
@@ -37,6 +35,7 @@ Nice to have:
 - :triangular_flag_on_post: **WIP-TAKA** Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
 - :triangular_flag_on_post: **WIP-KEY** Agregar el seller al momento de hacer los cambios de estado
 - :triangular_flag_on_post: **WIP-KEY** Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
+- :triangular_flag_on_post: **WIP-KEY** Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 
 
 
