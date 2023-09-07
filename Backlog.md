@@ -40,7 +40,7 @@ Nice to have:
 
 ## WIP :construction: 
 
-- :triangular_flag_on_post: Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
+- :triangular_flag_on_post: **WIP-TAKA** Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
 
 
 
