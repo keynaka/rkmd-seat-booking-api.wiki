@@ -19,7 +19,6 @@ Alertas&Trobleshooting:
 - Definir que alertar
 - :triangular_flag_on_post: Enviar mail cuando se produce una excepción StackTrace (Analizar)
 - Analizar alertas de AWS
-- :triangular_flag_on_post: Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
 - :triangular_flag_on_post: Verificar funcionamiento del back-up diario
 - :triangular_flag_on_post: Enviar mail cuando se supera el 90% de memory usage (used/committed)
 
@@ -41,7 +40,7 @@ Nice to have:
 
 ## WIP
 
-- :construction: :rice_ball: 
+- :construction: :rice_ball: - :triangular_flag_on_post: Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
 
 
 
