@@ -39,16 +39,6 @@ Nice to have:
 
 ----
 
-Previo a PROD: 
-- Finalizado el desarrollo y pruebas, limpiar la base de datos
-- Crear las butacas
-- Setear los precios de las butacas
-- Setear cantidad de días de reserva provisoria para pago en cash.
-- Setear cantidad de días de reserva provisoria para pago por Mercado Pago.
-- Sacar la opcion de Mercado Pago en la primer salida a Members&Family
-
-----
-
 ## WIP
 
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
