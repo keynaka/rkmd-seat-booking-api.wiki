@@ -52,7 +52,7 @@ Previo a PROD:
 ## WIP
 
 - :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
-- :construction: :rice_ball: **WIP-KEY** Implementar logica de fechas de pago y entrega de tickets; FECHA - HOR_INI - HOR_FIN - LUGAR - ENCARGADO
+
 
 
 ----
@@ -73,6 +73,9 @@ Para el caso MP: Ofrecer solo 24hrs??
 - :white_check_mark: GET endpoint que devuelva todos los asientos del teatro en el mismo formato que /recommendation para poder renderizar el estado de todos los asientos
 - :white_check_mark: solicitar y verificar renovación de dominio de matsuridaiko.com.ar - Fecha de vencimiento: 
 - :white_check_mark: Fix endpoint GET -> /v2/bookings/{bookingCode}/contacts/{dni}, retorna HttpStatus500 al consultar una reserva. Quitar verificación de hashCode de BCrypt
+- :white_check_mark: Implementar logica de fechas de pago y entrega de tickets; FECHA - HOR_INI - HOR_FIN - LUGAR - ENCARGADO
+- :white_check_mark: Endpoint de fechas habiles de admin dependiendo metodo de pago
+- :white_check_mark: Booking List
 
 Para el usuario final: 
 - :white_check_mark: Mail para cuándo el cliente reservó las butacas desde la web.
