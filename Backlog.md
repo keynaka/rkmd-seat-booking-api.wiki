@@ -41,7 +41,7 @@ Nice to have:
 
 ## WIP
 
-- :construction: :rice_ball: **WIP-TAKA** Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
+- :construction: :rice_ball: 
 
 
 
@@ -69,3 +69,4 @@ Para el caso MP: Ofrecer solo 24hrs??
 - :white_check_mark: Implementar logica de fechas de pago y entrega de tickets; FECHA - HOR_INI - HOR_FIN - LUGAR - ENCARGADO
 - :white_check_mark: Endpoint de fechas habiles de admin dependiendo metodo de pago
 - :white_check_mark: Booking List
+- :white_check_mark: Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
