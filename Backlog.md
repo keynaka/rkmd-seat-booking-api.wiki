@@ -10,10 +10,6 @@ Others:
 - Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - :triangular_flag_on_post: Agregar logica de conversion de TimeZone
-- :triangular_flag_on_post: Agregar el seller al momento de hacer los cambios de estado
-
-Para Rodri: 
-- Mapa de las butacas vacantes y ocupadas (Ver si es posible, colocar: row y column) -> tool tip (?) 
 
 Alertas&Trobleshooting:
 - Definir que alertar
@@ -27,9 +23,7 @@ Testing:
 - Pruebas de edicion de asientos en paralelo
 
 Para los admins:
-- Crear cuentas de admins
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
-- :triangular_flag_on_post: Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 - Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 
 Nice to have:
@@ -41,6 +35,8 @@ Nice to have:
 ## WIP :construction: 
 
 - :triangular_flag_on_post: **WIP-TAKA** Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
+- :triangular_flag_on_post: **WIP-KEY** Agregar el seller al momento de hacer los cambios de estado
+- :triangular_flag_on_post: **WIP-KEY** Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 
 
 
