@@ -31,6 +31,7 @@ Nice to have:
 ----
 
 ## WIP :construction: 
+- :triangular_flag_on_post: **WIP-KEY** Agregar status = PRE-EXPIRED al endpoint de reports
 
 
 
