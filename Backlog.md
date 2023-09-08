@@ -21,12 +21,12 @@ Testing:
 - Pruebas de edicion de asientos en paralelo
 
 Para los admins:
-- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
 - Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 
 Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
 - Analizar si se debe colocar limite de reservas por DNI
+- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
 
 ----
 
