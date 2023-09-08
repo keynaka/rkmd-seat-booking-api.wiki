@@ -10,6 +10,7 @@ Others:
 - :triangular_flag_on_post: Agregar logica de conversion de TimeZone
 - :triangular_flag_on_post: Agregar EntityGraph en las queries n+1
 - :triangular_flag_on_post: Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
+- :triangular_flag_on_post: Revisar por que no se envian los mails en copia 
 
 Alertas&Trobleshooting:
 - Definir que alertar
