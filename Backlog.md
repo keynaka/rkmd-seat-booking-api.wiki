@@ -9,6 +9,7 @@ Others:
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - :triangular_flag_on_post: Agregar logica de conversion de TimeZone
 - :triangular_flag_on_post: Agregar EntityGraph en las queries n+1
+- :triangular_flag_on_post: Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 
 Alertas&Trobleshooting:
 - Definir que alertar
