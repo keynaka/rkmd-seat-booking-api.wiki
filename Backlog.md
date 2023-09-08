@@ -32,11 +32,6 @@ Nice to have:
 
 ## WIP :construction: 
 
-- :triangular_flag_on_post: **WIP-TAKA** Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
-- :triangular_flag_on_post: **WIP-KEY** Agregar el seller al momento de hacer los cambios de estado
-- :triangular_flag_on_post: **WIP-KEY** Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
-- :triangular_flag_on_post: **WIP-KEY** Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
-
 
 
 ----
@@ -64,3 +59,7 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Endpoint de fechas habiles de admin dependiendo metodo de pago
 - Booking List
 - Crear endpoint de reporte general de ventas (Esto seria lo de estadistica): GET /v1/reports. Rodri dejo un formato que podriamos seguir para que puedan ponerse listas como values
+- Enviar un mail cuando el usuario finaliza el proceso de reserva (Enviar json con los datos de la reserva para utilizar ante un incidente en la base de datos)
+- Agregar el seller al momento de hacer los cambios de estado
+- Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
+- Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
