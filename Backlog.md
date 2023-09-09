@@ -34,7 +34,8 @@ Nice to have:
 ----
 
 ## WIP :construction: 
-- :triangular_flag_on_post: **WIP-KEY** Agregar status = PRE-EXPIRED al endpoint de reports
+- :triangular_flag_on_post: **WIP-KEY** Hidratar con dateCreated + lastUpdated + Seller al endpoint de bookingList
+- :triangular_flag_on_post: **WIP-KEY** Agregar un random para q se ordene distinto la lista de recomendados
 
 
 
@@ -67,3 +68,4 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Agregar el seller al momento de hacer los cambios de estado
 - Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 - Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
+- Agregar status = PRE-EXPIRED al endpoint de reports
