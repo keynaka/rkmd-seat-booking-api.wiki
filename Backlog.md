@@ -36,6 +36,7 @@ Nice to have:
 ## WIP :construction: 
 - :triangular_flag_on_post: **WIP-KEY** Hidratar con dateCreated + lastUpdated + Seller al endpoint de bookingList
 - :triangular_flag_on_post: **WIP-KEY** Agregar un random para q se ordene distinto la lista de recomendados
+- :triangular_flag_on_post: **WIP-KEY** Agregar endpoint que devuelva maximo tamaño disponible para combos
 
 
 
