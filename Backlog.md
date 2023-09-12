@@ -7,7 +7,6 @@
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
-- :triangular_flag_on_post: Agregar logica de conversion de TimeZone
 - :triangular_flag_on_post: Agregar EntityGraph en las queries n+1
 - :triangular_flag_on_post: Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 - :triangular_flag_on_post: Revisar por que no se envian los mails en copia 
@@ -36,6 +35,7 @@ Nice to have:
 - :triangular_flag_on_post: **WIP-KEY** Hidratar con dateCreated + lastUpdated + Seller al endpoint de bookingList
 - :triangular_flag_on_post: **WIP-KEY** Agregar un random para q se ordene distinto la lista de recomendados
 - :triangular_flag_on_post: **WIP-KEY** Agregar endpoint que devuelva maximo tamaño disponible para combos
+- :triangular_flag_on_post: **WIP-KEY** Agregar logica de conversion de TimeZone
 
 
 
