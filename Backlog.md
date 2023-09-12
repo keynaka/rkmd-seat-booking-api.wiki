@@ -21,7 +21,6 @@ Alertas&Trobleshooting:
 
 Testing:
 - Testing de todo que debemos tener un coverage del 10..20% jajajajaja
-- Pruebas de edicion de asientos en paralelo
 
 Para los admins:
 - Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
@@ -70,3 +69,4 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Agregar seguridad al endpoint de cambio de estado de booking/payment que usan los admins (user + password)
 - Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 - Agregar status = PRE-EXPIRED al endpoint de reports
+- Pruebas de edicion de asientos en paralelo
