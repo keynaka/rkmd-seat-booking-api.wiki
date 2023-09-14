@@ -30,10 +30,6 @@ Nice to have:
 ----
 
 ## WIP :construction: 
-- :triangular_flag_on_post: **WIP-KEY** Hidratar con dateCreated + lastUpdated + Seller al endpoint de bookingList
-- :triangular_flag_on_post: **WIP-KEY** Agregar un random para q se ordene distinto la lista de recomendados
-- :triangular_flag_on_post: **WIP-KEY** Agregar endpoint que devuelva maximo tamaño disponible para combos
-- :triangular_flag_on_post: **WIP-KEY** Agregar logica de conversion de TimeZone
 - :triangular_flag_on_post: **WIP-TAKA** Revisar por que no se envian los mails en copia 
 - :triangular_flag_on_post: **WIP-TAKA** Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a pre-expirado, a cancelado)
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
@@ -68,3 +64,7 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Agregar validación para que no se permita modificar reservas concretadas (Estado OCUPPIED) 
 - Agregar status = PRE-EXPIRED al endpoint de reports
 - Pruebas de edicion de asientos en paralelo
+- Hidratar con dateCreated + lastUpdated + Seller al endpoint de bookingList
+- Agregar un random para q se ordene distinto la lista de recomendados
+- Agregar endpoint que devuelva maximo tamaño disponible para combos
+- Agregar logica de conversion de TimeZone
