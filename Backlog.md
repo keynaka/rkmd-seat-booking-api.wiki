@@ -4,6 +4,9 @@
 
 ----
 
+Mailing:
+- :triangular_flag_on_post: Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
+
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
