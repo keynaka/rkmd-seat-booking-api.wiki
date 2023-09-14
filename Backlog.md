@@ -10,7 +10,6 @@ Mailing:
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
-- :triangular_flag_on_post: Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 
 Alertas&Trobleshooting:
 - Definir que alertar
@@ -21,9 +20,6 @@ Alertas&Trobleshooting:
 
 Testing:
 - Testing de todo que debemos tener un coverage del 10..20% jajajajaja
-
-Para los admins:
-- Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
 
 Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
@@ -36,6 +32,8 @@ Nice to have:
 - :triangular_flag_on_post: **WIP-TAKA** Revisar por que no se envian los mails en copia 
 - :triangular_flag_on_post: **WIP-TAKA** Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a pre-expirado, a cancelado)
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
+- :triangular_flag_on_post: **WIP-KEY** Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
+- :triangular_flag_on_post: **WIP-KEY** Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 ----
 
 ## DONE :white_check_mark:
