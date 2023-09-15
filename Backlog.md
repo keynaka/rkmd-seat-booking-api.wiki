@@ -32,7 +32,6 @@ Nice to have:
 - :triangular_flag_on_post: **WIP-TAKA** Revisar por que no se envian los mails en copia 
 - :triangular_flag_on_post: **WIP-TAKA** Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a pre-expirado, a cancelado)
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
-- :triangular_flag_on_post: **WIP-KEY** Devolver todos los TODOs para que vuelvan a setear la fecha de expiracion de Cash como corresponde (Cuando termine la prueba del 15/09 a las 00:00 verificando que no se envie el mail de expiracion)
 - :triangular_flag_on_post: **WIP-KEY** Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
 
 ----
@@ -70,3 +69,4 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Agregar un random para q se ordene distinto la lista de recomendados
 - Agregar endpoint que devuelva maximo tamaño disponible para combos
 - Agregar logica de conversion de TimeZone
+- Devolver todos los TODOs para que vuelvan a setear la fecha de expiracion de Cash como corresponde (Cuando termine la prueba del 15/09 a las 00:00 verificando que no se envie el mail de expiracion)
