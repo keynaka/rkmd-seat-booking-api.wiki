@@ -15,9 +15,6 @@ Alertas&Trobleshooting:
 - :triangular_flag_on_post: Verificar funcionamiento del back-up diario
 - Enviar mail cuando se supera el 90% de memory usage (used/committed)
 
-Testing:
-- Testing de todo que debemos tener un coverage del 10..20% jajajajaja
-
 Nice to have:
 - Analizar implementación para obtener IP de origen para evitar spam
 - Analizar si se debe colocar limite de reservas por DNI
@@ -30,6 +27,7 @@ Nice to have:
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
 - :triangular_flag_on_post: **WIP-TAKA** Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 - :triangular_flag_on_post: **WIP-KEY** Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
+- **WIP-KEY** Testing de todo que debemos tener un coverage del 10..20% jajajajaja
 
 ----
 
