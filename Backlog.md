@@ -6,6 +6,7 @@
 
 Mailing:
 - :triangular_flag_on_post: Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
+- :triangular_flag_on_post: Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
@@ -33,8 +34,7 @@ Nice to have:
 - :triangular_flag_on_post: **WIP-TAKA** Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a pre-expirado, a cancelado)
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
 - :triangular_flag_on_post: **WIP-KEY** Devolver todos los TODOs para que vuelvan a setear la fecha de expiracion de Cash como corresponde (Cuando termine la prueba del 15/09 a las 00:00 verificando que no se envie el mail de expiracion)
-- :triangular_flag_on_post: **WIP-KEY** Agregar endpoint para generar una reserva personalizada (Que no este pre-reservado, este vacante, sin recomendación)
-- :triangular_flag_on_post: **WIP-KEY** Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
+
 ----
 
 ## DONE :white_check_mark:
