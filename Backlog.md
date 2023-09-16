@@ -14,16 +14,6 @@
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
 - **WIP-KEY** Testing de todo que debemos tener un coverage del 10..20% jajajajaja
 
-----
-
-## CANCELLED ❌ 
-- Definir que alertar
-- Analizar alertas de AWS
-
-## OUT OF SCOPE ❌
-- Analizar implementación para obtener IP de origen para evitar spam
-- Analizar si se debe colocar limite de reservas por DNI
-- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
 
 ----
 
@@ -66,3 +56,14 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a cancelado)
 - Enviar mail cuando se produce una excepción StackTrace (Analizar)
 - Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
+
+----
+
+## CANCELLED ❌ 
+- Definir que alertar
+- Analizar alertas de AWS
+
+## OUT OF SCOPE ❌
+- Analizar implementación para obtener IP de origen para evitar spam
+- Analizar si se debe colocar limite de reservas por DNI
+- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
