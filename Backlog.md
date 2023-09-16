@@ -12,7 +12,7 @@
 
 - :triangular_flag_on_post: **WIP-TAKA** Verificar funcionamiento del back-up diario
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
-- **WIP-KEY** Testing de todo que debemos tener un coverage del 10..20% jajajajaja
+- **WIP-KEY** Testing de metodos principales
 
 
 ----
