@@ -6,11 +6,6 @@
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - Enviar mail cuando se supera el 90% de memory usage (used/committed)
 
-Nice to have:
-- Analizar implementación para obtener IP de origen para evitar spam
-- Analizar si se debe colocar limite de reservas por DNI
-- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
-
 ----
 
 ## WIP :construction: 
@@ -24,6 +19,10 @@ Nice to have:
 ## CANCELLED ❌ 
 - Definir que alertar
 - Analizar alertas de AWS
+Nice to have:
+- Analizar implementación para obtener IP de origen para evitar spam
+- Analizar si se debe colocar limite de reservas por DNI
+- Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
 
 ----
 
