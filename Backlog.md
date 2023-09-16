@@ -22,7 +22,7 @@ Nice to have:
 
 ----
 
-## Cancelled ❌ 
+## CANCELLED ❌ 
 - Definir que alertar
 - Analizar alertas de AWS
 
