@@ -12,6 +12,7 @@
 
 - :triangular_flag_on_post: **WIP-TAKA** Verificar funcionamiento del back-up diario
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
+- :triangular_flag_on_post: **WIP-KEY** Agregar endpoint para setear precio de una butaca (Para los VIP)
 - **WIP-KEY** Testing de metodos principales
 
 
