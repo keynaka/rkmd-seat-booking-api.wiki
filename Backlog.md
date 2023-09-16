@@ -19,7 +19,8 @@
 ## CANCELLED ❌ 
 - Definir que alertar
 - Analizar alertas de AWS
-Nice to have:
+
+## OUT OF SCOPE ❌
 - Analizar implementación para obtener IP de origen para evitar spam
 - Analizar si se debe colocar limite de reservas por DNI
 - Proceso automatico para enviar mail todos los dias (Listado de código de booking a vencer + Hacer el botón y endpoint (GET) que modifique el estado del pago/reserva)
