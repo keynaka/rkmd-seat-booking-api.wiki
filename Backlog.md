@@ -2,15 +2,11 @@
 
 :triangular_flag_on_post: Prioridad alta
 
-----
-
 Others: 
 - :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 
 Alertas&Trobleshooting:
-- Definir que alertar
-- Analizar alertas de AWS
 - :triangular_flag_on_post: Verificar funcionamiento del back-up diario
 - Enviar mail cuando se supera el 90% de memory usage (used/committed)
 
@@ -26,6 +22,12 @@ Nice to have:
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
 - :triangular_flag_on_post: **WIP-KEY** Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
 - **WIP-KEY** Testing de todo que debemos tener un coverage del 10..20% jajajajaja
+
+----
+
+## Cancelled ❌ 
+- Definir que alertar
+- Analizar alertas de AWS
 
 ----
 
