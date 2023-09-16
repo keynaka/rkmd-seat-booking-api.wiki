@@ -10,7 +10,7 @@ Others:
 
 Alertas&Trobleshooting:
 - Definir que alertar
-- :triangular_flag_on_post: Enviar mail cuando se produce una excepción StackTrace (Analizar)
+
 - Analizar alertas de AWS
 - :triangular_flag_on_post: Verificar funcionamiento del back-up diario
 - Enviar mail cuando se supera el 90% de memory usage (used/committed)
@@ -67,3 +67,4 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Revisar por que no se envian los mails en copia 
 - Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 - Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a cancelado)
+- Enviar mail cuando se produce una excepción StackTrace (Analizar)
