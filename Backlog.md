@@ -17,7 +17,6 @@ Nice to have:
 
 - :triangular_flag_on_post: **WIP-TAKA** Verificar funcionamiento del back-up diario
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
-- :triangular_flag_on_post: **WIP-KEY** Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
 - **WIP-KEY** Testing de todo que debemos tener un coverage del 10..20% jajajajaja
 
 ----
@@ -66,3 +65,4 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Modificar orden en el que se ejecuta el envio de mails para evitar el envio de una confirmación erronea
 - Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a cancelado)
 - Enviar mail cuando se produce una excepción StackTrace (Analizar)
+- Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
