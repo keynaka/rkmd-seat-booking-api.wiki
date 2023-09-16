@@ -10,7 +10,6 @@ Others:
 
 Alertas&Trobleshooting:
 - Definir que alertar
-
 - Analizar alertas de AWS
 - :triangular_flag_on_post: Verificar funcionamiento del back-up diario
 - Enviar mail cuando se supera el 90% de memory usage (used/committed)
