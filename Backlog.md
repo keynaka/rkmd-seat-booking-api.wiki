@@ -2,7 +2,6 @@
 
 :triangular_flag_on_post: Prioridad alta
 
-- :triangular_flag_on_post: Asociar sub-dominio de matsudaiko.com.ar 
 - :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 - Enviar mail cuando se supera el 90% de memory usage (used/committed)
 
@@ -10,6 +9,7 @@
 
 ## WIP :construction: 
 
+- :triangular_flag_on_post: **WIP-TAKA** Asociar sub-dominio de matsudaiko.com.ar 
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
 - :triangular_flag_on_post: **WIP-KEY** Agregar endpoint para setear precio de una butaca (Para los VIP)
 - **WIP-KEY** Testing de metodos principales
