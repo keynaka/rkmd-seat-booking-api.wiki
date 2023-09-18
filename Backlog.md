@@ -10,7 +10,6 @@
 
 ## WIP :construction: 
 
-- :triangular_flag_on_post: **WIP-TAKA** Verificar funcionamiento del back-up diario
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
 - :triangular_flag_on_post: **WIP-KEY** Agregar endpoint para setear precio de una butaca (Para los VIP)
 - **WIP-KEY** Testing de metodos principales
@@ -57,7 +56,7 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Mail de backup cuando la reserva cambia de estado (a pagado, a expirado, a reservado, a cancelado)
 - Enviar mail cuando se produce una excepción StackTrace (Analizar)
 - Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
-
+- Verificar funcionamiento del back-up diario
 ----
 
 ## CANCELLED ❌ 
