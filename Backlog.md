@@ -2,8 +2,7 @@
 
 :triangular_flag_on_post: Prioridad alta
 
-- :triangular_flag_on_post: Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
-- Enviar mail cuando se supera el 90% de memory usage (used/committed)
+- Probar el CORS para que sea especificamente de una request del front y no el '*' que dejamos ahora
 
 ----
 
@@ -62,6 +61,7 @@ Para el caso MP: Ofrecer solo 24hrs??
 ## CANCELLED ❌ 
 - Definir que alertar
 - Analizar alertas de AWS
+- Enviar mail cuando se supera el 90% de memory usage (used/committed)
 
 ## OUT OF SCOPE ❌
 - Analizar implementación para obtener IP de origen para evitar spam
