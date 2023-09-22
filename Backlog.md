@@ -11,7 +11,6 @@
 
 - :triangular_flag_on_post: **WIP-TAKA** Asociar sub-dominio de matsudaiko.com.ar 
 - :triangular_flag_on_post: **WIP-TAKA** Agregar EntityGraph en las queries n+1
-- :triangular_flag_on_post: **WIP-KEY** Agregar endpoint para setear precio de una butaca (Para los VIP)
 - **WIP-KEY** Testing de metodos principales
 
 
@@ -57,6 +56,7 @@ Para el caso MP: Ofrecer solo 24hrs??
 - Enviar mail cuando se produce una excepción StackTrace (Analizar)
 - Terminar ultima version de los mails. Agregarle las fechas disponibles para que puedan ir a retirar
 - Verificar funcionamiento del back-up diario
+- Agregar endpoint para setear precio de una butaca (Para los VIP)
 ----
 
 ## CANCELLED ❌ 
